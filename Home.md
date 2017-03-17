@@ -14,7 +14,7 @@
 `git-draw` will display the following image
 
 [[example.png]]
-
+![](https://github.com/sensorflo/git-draw/wiki/example.png)
 ## Documentation
 The text provided here is a copy of the documentation the `git-draw` script contains.
 
